@@ -643,8 +643,8 @@
     },
     "notChatbot": {
       "eyebrow": "Por que um chat genérico não basta",
-      "title": "O ChatGPT não resolve isso, e <accent>não somos só nós dizendo</accent>",
-      "description": "Conectar um modelo de linguagem direto a um banco de dados não basta para responder perguntas de negócio com confiança. A Anthropic, empresa por trás do Claude, documentou isso publicamente sobre a própria analítica interna.",
+      "title": "Consultar dados não é o mesmo que <accent>entender um negócio</accent>.",
+      "description": "ChatGPT, Gemini ou Claude podem analisar dados, mas sem contexto de negócio, métricas bem definidas e relações entre fontes, suas respostas podem ser plausíveis, porém incorretas. A Nivii conecta os dados, o contexto e a lógica da sua empresa para explicar o que está acontecendo e por quê, com respostas confiáveis.",
       "stat": "21% → 95%",
       "statLead": "Foi essa a precisão inicial de um modelo conectado cru a um banco de dados.",
       "statBody": "A diferença veio de camadas de contexto de negócio, definições claras e validação constante: exatamente o que o Beacon constrói antes de responder sua primeira pergunta.",
@@ -690,7 +690,7 @@
         {
           "question": "Quanto capital está parado em estoque?",
           "metric": "+50%",
-          "title": "Dinheiro parado em gôndolas e depósitos",
+          "title": "Dinheiro travado em gôndolas e depósitos",
           "description": "Mais da metade do estoque estava há seis meses sem girar e uma parte não vendia uma unidade havia um ano. Com uma política de liquidação por idade de estoque, isso é capital que volta ao caixa neste trimestre."
         }
       ],
@@ -842,7 +842,7 @@
         },
         {
           "question": "Meus dados ficam na nuvem da Nivii? Quão seguro é isso?",
-          "answer": "Sim, esse é o modelo do Beacon: entregamos a simplicidade de não operar infraestrutura própria. Em troca, seus dados vivem em um ambiente isolado e exclusivo da sua empresa, criptografado em repouso e em trânsito, e nunca se misturam com os de outro cliente. Se você prefere que seus dados nunca saiam do seu perímetro, essa é a arquitetura do Nivii Enterprise."
+          "answer": "Sim, esse é o modelo do Beacon: entregamos a simplicidade de não operar infraestrutura própria. Em troca, seus dados vivem em um ambiente isolado e exclusivo da sua empresa, criptografado em repouso e em trânsito, e nunca se misturam com os de outro cliente. Estamos em processo de certificação SOC. Se você prefere que seus dados nunca saiam do seu perímetro, essa é a arquitetura do Nivii Enterprise."
         },
         {
           "question": "Quanto tempo até ver valor, além do piloto?",

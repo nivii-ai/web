@@ -643,8 +643,8 @@
     },
     "notChatbot": {
       "eyebrow": "Why a generic chat is not enough",
-      "title": "ChatGPT does not solve this, and <accent>it is not only us saying it</accent>",
-      "description": "Wiring a language model straight into a database is not enough to answer business questions with confidence. Anthropic, the company behind Claude, documented this publicly about its own internal analytics.",
+      "title": "Querying data is not the same as <accent>understanding a business</accent>.",
+      "description": "ChatGPT, Gemini or Claude can analyze data, but without business context, well-defined metrics and relationships between sources, their answers can be plausible yet wrong. Nivii connects your company's data, context and logic to explain what is happening and why, with answers you can trust.",
       "stat": "21% → 95%",
       "statLead": "That is how low the accuracy of a model connected raw to a database was at first.",
       "statBody": "The difference came from business context layers, clear definitions and constant validation — exactly what Beacon builds before answering your first question.",
@@ -690,7 +690,7 @@
         {
           "question": "How much capital is sitting still in stock?",
           "metric": "+50%",
-          "title": "Money parked on shelves and in warehouses",
+          "title": "Money stalled on shelves and in warehouses",
           "description": "More than half the stock hadn't turned over in six months, and part of it hadn't sold a single unit in a year. With a clearance policy by stock age, that is capital back in the till this quarter."
         }
       ],
@@ -842,7 +842,7 @@
         },
         {
           "question": "Does my data live in Nivii's cloud? How safe is that?",
-          "answer": "Yes, that is the Beacon model: we hand you the simplicity of not running your own infrastructure. In exchange, your data lives in an isolated environment exclusive to your company, encrypted at rest and in transit, and is never mixed with another client's. If you would rather your data never leave your own perimeter, that is the Nivii Enterprise architecture."
+          "answer": "Yes, that is the Beacon model: we hand you the simplicity of not running your own infrastructure. In exchange, your data lives in an isolated environment exclusive to your company, encrypted at rest and in transit, and is never mixed with another client's. We are in the process of SOC certification. If you would rather your data never leave your own perimeter, that is the Nivii Enterprise architecture."
         },
         {
           "question": "How long until we see value beyond the pilot?",
