@@ -22,9 +22,9 @@ const clients: Logo[] = [
 ];
 
 const partners: Logo[] = [
+  { name: "KPMG", slug: "kpmg", ratio: 2.51, ink: 0.34 },
   { name: "iQuant", slug: "iquant", ratio: 3.46, ink: 0.18 },
   { name: "PCG", slug: "pcg", ratio: 2.4, ink: 0.37 },
-  { name: "KPMG", slug: "kpmg", ratio: 2.51, ink: 0.34 },
 ];
 
 function logoHeight({ ratio, ink, scale = 1 }: Logo) {
